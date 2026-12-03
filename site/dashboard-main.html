@@ -1,0 +1,191 @@
+<main>
+<section class="hero wf-hero">
+  <div class="hx-wrap">
+    <div class="hx-reveal">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><a href="index.html#services">Services</a><span>/</span><b>Dashboards &amp; web apps</b></nav>
+      <span class="hx-eyebrow">Dashboard design services</span>
+      <h1 class="hx-display wf-h1 wp-h1">Dashboard design services<span class="hx-period">.</span><br><span class="hx-grad-text">Data your team reads at a glance.</span></h1>
+      <p class="hx-lead">UI design and front-end for admin panels, CRMs and SaaS dashboards - every screen and every state, in light and dark. Delivered as clean HTML and Tailwind CSS, ready for your developers to connect to your API.</p>
+      <div class="hero__cta">
+        <a class="hx-btn hx-btn--primary" href="#contact">Start a dashboard</a>
+        <a class="hx-btn hx-btn--ghost" href="#pricing">See prices</a>
+      </div>
+      <div class="hero__meta">
+        <a href="#contact" class="online"><i class="dot"></i><b>We are online</b>&nbsp;- message us now</a>
+        <div>From <b>€990</b></div>
+        <div><b>Front-end only</b></div>
+      </div>
+    </div>
+
+    <div class="db hx-reveal" id="db" aria-label="Brieflow dashboard: switch screens and themes, see the API each screen expects">
+      <div class="db__top">
+        <div class="db__tabs" id="dbTabs" role="group" aria-label="Screens">
+          <button type="button" data-k="overview">Overview</button><button type="button" data-k="analytics">Analytics</button><button type="button" data-k="board">Board</button><button type="button" data-k="invoices">Invoices</button><button type="button" data-k="calendar">Calendar</button>
+        </div>
+        <button type="button" class="db__theme" id="dbTheme" aria-pressed="true"><i></i><span>Dark</span></button>
+      </div>
+      <div class="hx-browser">
+        <div class="hx-browser__bar"><i></i><i></i><i></i><span class="lp__url" id="dbUrl">app.brieflow.io/overview</span></div>
+        <div class="db__view" id="dbView"></div>
+      </div>
+      <div class="db__api"><div class="db__apibar"><b>Data contract</b><span id="dbStatus">200 OK</span></div><pre id="dbCode"></pre></div>
+      <div class="db__badge"><b>29 screens</b><span>light + dark · Tailwind</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="strip__track" id="strip"></div></div>
+
+<div class="sheet tone-light">
+<section class="sec" id="included">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">What's included</span><h2 class="hx-h2">Everything your developers need, nothing they have to redraw</h2></div>
+      <p class="hx-muted">We design and build the front-end. Your team - or the developers you hire - connect it to the data. No backend, no surprises.</p>
+    </div>
+    <div class="incl">
+      <div class="incl__item hx-reveal"><b>Screen map and flows</b><span>Who uses the dashboard, what they check first and what they do next - mapped before any pixels.</span></div>
+      <div class="incl__item hx-reveal"><b>Designed straight in code</b><span>No static mockups: from day one you click through real screens in your browser.</span></div>
+      <div class="incl__item hx-reveal"><b>Every state</b><span>Empty, loading, error, long names and huge numbers - designed, not left for later.</span></div>
+      <div class="incl__item hx-reveal"><b>Charts and tables</b><span>Readable charts, sortable tables, filters, search and pagination that work with real data.</span></div>
+      <div class="incl__item hx-reveal"><b>Light and dark themes</b><span>Both themes from one set of design tokens, switched with a single attribute.</span></div>
+      <div class="incl__item hx-reveal"><b>Works on any screen</b><span>Collapsible sidebar, tables that scroll, layouts that hold from a laptop to a phone.</span></div>
+      <div class="incl__item hx-reveal"><b>Accessible by default</b><span>Keyboard navigation, focus states, contrast and labels checked on every component.</span></div>
+      <div class="incl__item hx-reveal"><b>Developer handoff</b><span>A UI kit page, notes on every component and the data each screen expects from the API.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pricing" style="padding-top:20px">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">Prices</span><h2 class="hx-h2">Start from Brieflow or design from scratch</h2></div>
+      <p class="hx-muted">Fixed price agreed after a short brief. Front-end only: the backend stays with your developers.</p>
+    </div>
+    <div class="plans plans--two">
+      <article class="plan hx-reveal">
+        <span class="tag" style="--c:#13a38b">On Brieflow</span>
+        <h3>Our dashboard, your product</h3>
+        <div class="plan__price"><small>from</small> <b>€990</b></div>
+        <p class="plan__note">Brieflow adapted to your brand, sections and data - the fastest way to a polished admin panel.</p>
+        <ul><li>Up to 10 screens adapted</li><li>Your colors, logo and navigation</li><li>Light and dark themes</li><li>Ready in 2-3 weeks</li></ul>
+        <a class="hx-btn hx-btn--ghost" href="#contact">Start on Brieflow</a>
+      </article>
+      <article class="plan plan--main hx-reveal">
+        <span class="badge-top">Made for your product</span>
+        <span class="tag" style="--c:#7a1cff">Custom dashboard</span>
+        <h3>Designed around your data</h3>
+        <div class="plan__price"><small id="dsFrom">from</small> <b id="dsPrice">€1,490</b></div>
+        <p class="plan__note" id="dsNote">A simple panel: overview, a table, a record page and settings - designed from scratch for your users.</p>
+        <div class="dir ds" role="group" aria-label="Number of screens"><button type="button" aria-pressed="true" data-s="0">Up to 7 screens</button><button type="button" aria-pressed="false" data-s="1">Up to 15</button><button type="button" aria-pressed="false" data-s="2">25+</button></div>
+        <ul><li>Your own design system and UI kit</li><li>Every state, light and dark</li><li>Charts, tables, forms, flows</li><li id="dsTime">Ready in 2-3 weeks</li></ul>
+        <a class="hx-btn hx-btn--primary" href="#contact">Start a custom dashboard</a>
+      </article>
+    </div>
+    <p class="plans__foot hx-muted">Delivered in HTML and Tailwind CSS. React or Vue components, extra screens and ongoing design support - quoted after a short brief.</p>
+  </div>
+</section>
+
+<section class="sec" id="work" style="padding-top:20px">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">Dashboard work</span><h2 class="hx-h2">Click through every screen</h2></div>
+      <p class="hx-muted">Brieflow is our agency dashboard and CRM: 29 screens, two themes, live and open to explore.</p>
+    </div>
+    <div class="work">
+      <a class="case case--wide hx-reveal" href="https://brieflow-html.hexwell.studio/" target="_blank" rel="noopener">
+        <div class="case__img"><img src="img/bf-overview-light.jpg" alt="Brieflow agency dashboard, light theme" loading="lazy"></div>
+        <div class="case__meta"><div><div class="tags"><span>Dashboard</span><span>CRM</span><span>Tailwind CSS</span></div><h3>Brieflow</h3><p>Glass admin dashboard and CRM: analytics, finance, projects board, invoices, calendar, team and settings</p></div><span class="case__go">Open live demo <i>↗</i></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+</div>
+
+<section class="sec">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">How we work</span><h2 class="hx-h2">From the first call to the handoff</h2></div>
+      <p class="hx-muted">You see working screens every week, not a presentation at the end.</p>
+    </div>
+    <div class="steps">
+      <div class="step hx-reveal"><span class="hx-badge">01</span><h3>Brief and screen map</h3><p>Users, data and tasks. We agree the list of screens and what each one answers.</p><small>WEEK 1</small></div>
+      <div class="step hx-reveal"><span class="hx-badge">02</span><h3>Key screens</h3><p>The design system and the two or three screens people open most - live in the browser.</p><small>WEEK 1-2</small></div>
+      <div class="step hx-reveal"><span class="hx-badge">03</span><h3>All screens and states</h3><p>Every screen, empty and error states, both themes, every breakpoint.</p><small>WEEK 2-5</small></div>
+      <div class="step hx-reveal"><span class="hx-badge">04</span><h3>Handoff</h3><p>Code, UI kit and data notes delivered, plus a call with your developers.</p><small>HANDOFF DAY</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="sheet tone-light">
+<section class="sec" id="compare">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">Who does what</span><h2 class="hx-h2">We build the screens, your developers bring the data</h2></div>
+      <p class="hx-muted">A clear line between design and backend keeps the project fast and the price fixed.</p>
+    </div>
+    <div class="vs hx-reveal">
+      <div class="vs__col vs__col--db">
+        <h3>We deliver</h3>
+        <ul>
+          <li>Every screen as clean HTML and Tailwind CSS</li>
+          <li>Interactions, charts, filters and both themes</li>
+          <li>A UI kit and notes for each component</li>
+          <li>The data shape each screen expects</li>
+        </ul>
+      </div>
+      <div class="vs__col">
+        <h3>Your developers handle</h3>
+        <ul>
+          <li>The API, database and authentication</li>
+          <li>Connecting screens to real data</li>
+          <li>Hosting, deployment and security</li>
+          <li>The framework of your app, if any</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:20px">
+  <div class="hx-wrap faq-grid">
+    <div class="hx-reveal"><span class="hx-eyebrow">FAQ</span><h2 class="hx-h2" style="margin-top:16px">Dashboard questions we hear first</h2></div>
+    <div class="hx-faq hx-reveal">
+      <details open><summary>How much does a dashboard cost?</summary><p class="hx-muted">Adapting our Brieflow dashboard starts at €990 for up to 10 screens. A custom dashboard depends on its size: up to 7 screens €1,490, up to 15 screens €2,490, 25 screens and more from €3,900. The price is fixed after a short brief.</p></details>
+      <details><summary>Do you build the backend?</summary><p class="hx-muted">No - we do the front-end only. We hand over screens with notes on the data each one needs, so your developers connect them without guessing.</p></details>
+      <details><summary>What do we receive?</summary><p class="hx-muted">Clean HTML, Tailwind CSS and a little JavaScript for interactions, plus a UI kit page and documentation. React or Vue components are quoted separately.</p></details>
+      <details><summary>Can you redesign our existing admin panel?</summary><p class="hx-muted">Yes. Send screenshots or access to a test account - we map what works, what confuses users and redesign the screens that matter most.</p></details>
+      <details><summary>How long does it take?</summary><p class="hx-muted">2-3 weeks on Brieflow or for a small custom dashboard, 4-5 weeks for up to 15 screens, 6 weeks or more for larger apps.</p></details>
+      <details><summary>Will you sign an NDA?</summary><p class="hx-muted">Yes. Dashboards often show private data, so we work with demo data and sign an NDA when you need one.</p></details>
+    </div>
+  </div>
+</section>
+</div>
+
+<section class="sec" id="contact">
+  <div class="hx-wrap">
+    <div class="hx-panel cta hx-reveal">
+      <div class="cta__text">
+      <span class="hx-eyebrow">Start a dashboard</span>
+      <h2 class="hx-h2">Tell us what your team needs to see<span class="hx-period">.</span></h2>
+      <p class="hx-lead">A few lines about the product and who uses it is enough - screenshots of the current admin help too. We reply within one business day in English, Romanian or Russian.</p>
+      <div class="contact-row"><small>Prefer to chat?</small>
+        <a class="msgr" href="https://t.me/+37378185218" style="--c:#2aabee"><i></i>Telegram</a>
+        <a class="msgr" href="https://wa.me/37378185218" style="--c:#25d366"><i></i>WhatsApp</a>
+        <a class="msgr" href="viber://chat?number=%2B37378185218" style="--c:#7360f2"><i></i>Viber</a>
+        <a class="hx-btn hx-btn--primary" href="mailto:hello@hexwell.studio">hello@hexwell.studio</a>
+      </div>
+      </div>
+      <form class="cta__form" novalidate>
+        <div class="f-row"><label class="f"><span>Name</span><input name="name" autocomplete="name" required placeholder="Your name"></label>
+        <label class="f"><span>Email, phone or Telegram</span><input name="contact" required placeholder="So we can reply"></label></div>
+        <fieldset class="f"><legend>What do you need?</legend><div class="chips-in"><label class="chip"><input type="radio" name="need" value="Landing page"><span>Landing page</span></label><label class="chip"><input type="radio" name="need" value="Business website"><span>Business website</span></label><label class="chip"><input type="radio" name="need" value="Custom design"><span>Custom design</span></label><label class="chip"><input type="radio" name="need" value="Template setup"><span>Template setup</span></label><label class="chip"><input type="radio" name="need" value="Webflow site"><span>Webflow site</span></label><label class="chip"><input type="radio" name="need" value="WordPress site"><span>WordPress site</span></label><label class="chip"><input type="radio" name="need" value="Migration"><span>Migration</span></label><label class="chip"><input type="radio" name="need" value="Dashboard" checked><span>Dashboard</span></label><label class="chip"><input type="radio" name="need" value="Other"><span>Other</span></label></div></fieldset>
+        <label class="f"><span>Message or link to your current site</span><textarea name="msg" rows="3" placeholder="A few lines about the project"></textarea></label>
+        <button class="hx-btn hx-btn--primary" type="submit">Send request</button>
+        <p class="f-note">We reply within one business day. No newsletters, no spam.</p>
+        <div class="f-done" role="status" hidden><b>Thank you - we've got it.</b><span>We'll reply within one business day, usually much sooner.</span></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>

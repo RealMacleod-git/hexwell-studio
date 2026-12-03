@@ -1,0 +1,11 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();
+const m=await b.newPage({viewport:{width:390,height:844},hasTouch:true});
+await m.goto('file://'+process.cwd()+'/home.html');await m.waitForTimeout(400);
+const f=m.locator('.facet').nth(3);await f.scrollIntoViewIfNeeded();
+await f.tap();await m.waitForTimeout(300);console.log('after 1st tap',await m.evaluate(()=>location.hash),await m.locator('.facet.is-active').count());
+await f.tap();await m.waitForTimeout(300);console.log('after 2nd tap',await m.evaluate(()=>location.hash));
+const d=await b.newPage({viewport:{width:1440,height:900}});
+await d.goto('file://'+process.cwd()+'/home.html');await d.waitForTimeout(400);
+await d.locator('.facet').nth(1).click();await d.waitForTimeout(300);console.log('desktop click',await d.evaluate(()=>location.hash));
+await b.close();})();

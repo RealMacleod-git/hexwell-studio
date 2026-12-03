@@ -1,0 +1,128 @@
+<main>
+<section class="hero wf-hero wk-hero">
+  <div class="hx-wrap">
+    <div class="hx-reveal">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><b>Work</b></nav>
+      <span class="hx-eyebrow">Web design portfolio</span>
+      <h1 class="hx-display wf-h1 wp-h1">Our work<span class="hx-period">.</span><br><span class="hx-grad-text">Designed, built and shipped.</span></h1>
+      <p class="hx-lead">Live sites and templates we designed and built in Webflow, WordPress and code, plus design work by our lead designer. Every project is labelled honestly: live, template, in progress or concept.</p>
+      <div class="hero__cta">
+        <a class="hx-btn hx-btn--primary" href="#projects">Browse projects</a>
+        <a class="hx-btn hx-btn--ghost" href="#contact">Start a project</a>
+      </div>
+      <div class="wk-stats">
+        <div><b id="wkTotal">16</b><span>projects</span></div>
+        <div><b>3</b><span>live sites</span></div>
+        <div><b>2</b><span>engines + code</span></div>
+        <div><b>+1</b><span>new every week</span></div>
+      </div>
+    </div>
+    <div class="wk-wall hx-reveal" id="wkWall" aria-hidden="true"></div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="strip__track" id="strip"></div></div>
+
+<div class="sheet tone-light">
+<section class="sec" id="featured">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">Case study</span><h2 class="hx-h2">Seedline: one design, two engines</h2></div>
+      <p class="hx-muted">A venture fund website we designed in the browser, built in Webflow and then ported to a WordPress block theme - pixel for pixel. Switch the engine and compare.</p>
+    </div>
+    <div class="wk-feat hx-reveal">
+      <div class="wk-feat__shot">
+        <div class="wk-eng" id="wkEng" role="group" aria-label="Engine">
+          <span class="wk-eng__pill" id="wkEngPill"></span>
+          <button type="button" aria-pressed="true" data-e="wf"><i style="--c:#146ef5"></i>Webflow</button><button type="button" aria-pressed="false" data-e="wp"><i style="--c:#3858e9"></i>WordPress</button>
+        </div>
+        <div class="hx-browser">
+          <div class="hx-browser__bar"><i></i><i></i><i></i><span class="lp__url" id="wkUrl">seedline-0ba0c4.webflow.io</span></div>
+          <div class="wk-feat__view">
+            <img src="img/seedline-webflow.jpg" alt="Seedline built in Webflow, first screen" class="on" data-e="wf">
+            <img src="img/seedline-wp.jpg" alt="Seedline as a WordPress block theme, first screen" data-e="wp" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <div class="wk-feat__info">
+        <dl class="wk-facts">
+          <div><dt>Client</dt><dd>Our own template</dd></div>
+          <div><dt>Year</dt><dd>2026</dd></div>
+          <div><dt>Stack</dt><dd>Webflow · WordPress FSE · HTML</dd></div>
+        </dl>
+        <h3>The task</h3>
+        <p class="hx-muted">Make one premium design that buyers can run on either platform, without the WordPress version feeling like a copy.</p>
+        <h3>What we did</h3>
+        <ul class="wk-did">
+          <li>Designed the whole site straight in the browser, with its own design system</li>
+          <li>Built it in Webflow, with the content in the CMS so the team can edit it</li>
+          <li>Ported it to a WordPress block theme with a companion plugin - no page builder</li>
+          <li>Released both versions as templates with live demos</li>
+        </ul>
+        <div class="wk-feat__go">
+          <a class="hx-btn hx-btn--primary" href="https://seedline-0ba0c4.webflow.io/" target="_blank" rel="noopener">Webflow site ↗</a>
+          <a class="hx-btn hx-btn--ghost" href="https://seedline.hexwell.studio/" target="_blank" rel="noopener">WordPress site ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projects" style="padding-top:20px">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">All projects</span><h2 class="hx-h2">Websites, stores and apps</h2></div>
+      <p class="hx-muted">Filter by what we did. Open any project for the brief, what we did and every screen.</p>
+    </div>
+    <div class="wk-bar hx-reveal">
+      <div class="cdf" id="wkFilter" role="group" aria-label="Filter projects"></div>
+      <div class="wk-legend"><span class="st st--live">Live</span><span class="st st--tpl">Template</span><span class="st st--wip">In progress</span><span class="st st--concept">Concept</span></div>
+    </div>
+    <div class="work cd-work wk-grid" id="wkGrid"></div>
+  </div>
+</section>
+</div>
+
+<section class="sec" id="studio">
+  <div class="hx-wrap">
+    <div class="sec-head hx-reveal">
+      <div><span class="hx-eyebrow">In the studio now</span><h2 class="hx-h2">What we are building this month</h2></div>
+      <p class="hx-muted">Our own projects move from design to live sites in public. Each one ends up here as a full case study.</p>
+    </div>
+    <div class="wk-now" id="wkNow"></div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="hx-wrap">
+    <div class="hx-panel cta hx-reveal">
+      <div class="cta__text">
+      <span class="hx-eyebrow">Your project next</span>
+      <h2 class="hx-h2">Want your site on this page<span class="hx-period">?</span></h2>
+      <p class="hx-lead">Tell us about your business and a couple of sites you like. We reply within one business day in English, Romanian or Russian.</p>
+      <div class="contact-row"><small>Prefer to chat?</small>
+        <a class="msgr" href="https://t.me/+37378185218" style="--c:#2aabee"><i></i>Telegram</a>
+        <a class="msgr" href="https://wa.me/37378185218" style="--c:#25d366"><i></i>WhatsApp</a>
+        <a class="msgr" href="viber://chat?number=%2B37378185218" style="--c:#7360f2"><i></i>Viber</a>
+        <a class="hx-btn hx-btn--primary" href="mailto:hello@hexwell.studio">hello@hexwell.studio</a>
+      </div>
+      </div>
+      <form class="cta__form" novalidate>
+        <div class="f-row"><label class="f"><span>Name</span><input name="name" autocomplete="name" required placeholder="Your name"></label>
+        <label class="f"><span>Email, phone or Telegram</span><input name="contact" required placeholder="So we can reply"></label></div>
+        <fieldset class="f"><legend>What do you need?</legend><div class="chips-in"><label class="chip"><input type="radio" name="need" value="Landing page"><span>Landing page</span></label><label class="chip"><input type="radio" name="need" value="Business website"><span>Business website</span></label><label class="chip"><input type="radio" name="need" value="Custom design"><span>Custom design</span></label><label class="chip"><input type="radio" name="need" value="Template setup"><span>Template setup</span></label><label class="chip"><input type="radio" name="need" value="Webflow site"><span>Webflow site</span></label><label class="chip"><input type="radio" name="need" value="WordPress site"><span>WordPress site</span></label><label class="chip"><input type="radio" name="need" value="Migration"><span>Migration</span></label><label class="chip"><input type="radio" name="need" value="Dashboard"><span>Dashboard</span></label><label class="chip"><input type="radio" name="need" value="Other"><span>Other</span></label></div></fieldset>
+        <label class="f"><span>Message or link to your current site</span><textarea name="msg" rows="3" placeholder="A few lines about the project"></textarea></label>
+        <button class="hx-btn hx-btn--primary" type="submit">Send request</button>
+        <p class="f-note">We reply within one business day. No newsletters, no spam.</p>
+        <div class="f-done" role="status" hidden><b>Thank you - we've got it.</b><span>We'll reply within one business day, usually much sooner.</span></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<dialog class="cdv wkv" id="wkv" aria-labelledby="wkvTitle">
+  <div class="cdv__bar"><div><div class="tags" id="wkvTags"></div><h3 id="wkvTitle">Project</h3></div>
+    <div class="cdv__nav"><button type="button" id="wkvPrev" aria-label="Previous project">←</button><button type="button" id="wkvNext" aria-label="Next project">→</button><button type="button" id="wkvClose" aria-label="Close">✕</button></div></div>
+  <div class="wkv__wrap"><aside class="wkv__info" id="wkvInfo"></aside><div class="cdv__body" id="wkvBody"></div></div>
+</dialog>
+</main>

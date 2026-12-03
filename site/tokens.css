@@ -1,0 +1,62 @@
+/* Hexwell Studio – design tokens. Light by default, dark on dark-mode systems; data-theme="light|dark" forces a theme.
+   Fonts: point the url() paths at assets/fonts (or inline as base64 where external files are not allowed). */
+@font-face { font-family: "Space Grotesk"; src: url("assets/space-grotesk-latin.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "JetBrains Mono"; src: url("assets/jetbrains-mono-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  /* Brand – the six facets of the mark (fixed in both themes) */
+  --hx-pink: #ff4fb4;    --hx-pink-deep: #e0168c;
+  --hx-orange: #ffb020;  --hx-orange-deep: #f57a00;
+  --hx-coral: #ff6a3a;   --hx-coral-deep: #f2304e;
+  --hx-purple: #9a35ff;  --hx-purple-deep: #7a12e8;
+  --hx-indigo: #4a0bc0;  --hx-indigo-deep: #33029a;
+  --hx-violet: #7a1cff;  --hx-violet-deep: #5a05e0;
+  --hx-ink-night: #0d0a17; /* brand night background */
+  --hx-paper: #f7f5fd;     /* the white of the H */
+
+  /* Signature gradient – buttons, one highlighted phrase, accents. Never on body text or large areas. */
+  --grad: linear-gradient(100deg, #9a35ff, #ff4fb4 55%, #ffb020);
+  --grad-soft: linear-gradient(100deg, rgba(154,53,255,.14), rgba(255,79,180,.12) 55%, rgba(255,176,32,.12));
+
+  /* Typography */
+  --font-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --fs-display: clamp(44px, 6vw, 76px);  /* lh .98, ls -.05em, 700 */
+  --fs-h2: clamp(32px, 4vw, 52px);       /* lh 1.05, ls -.04em, 700 */
+  --fs-h3: 21px;                         /* lh 1.25, ls -.02em, 600-700 */
+  --fs-lead: clamp(18px, 1.6vw, 21px);
+  --fs-body: 17px;                       /* lh 1.6 */
+  --fs-small: 15px;
+  --fs-eyebrow: 13px;                    /* mono 600, ls .14em, uppercase */
+
+  /* Space (8-pt), radius, motion */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px; --s-9: 96px;
+  --r-sm: 11px; --r-md: 14px; --r-lg: 20px; --r-xl: 28px; --r-pill: 999px;
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --dur: .25s; --dur-reveal: .8s;
+  --container: 1180px;
+
+  /* Light theme (default) */
+  --bg: #f7f4fb; --bg-2: #ffffff; --ink: #17131f; --muted: #5d5868;
+  --line: rgba(23,19,31,.10); --line-2: rgba(23,19,31,.18); --card: rgba(255,255,255,.75);
+  --accent-violet: #7a1cff; --accent-pink: #e81f8c; --accent-orange: #f08a00; /* darker variants for text on light */
+  --glow-1: rgba(154,53,255,.20); --glow-2: rgba(255,79,180,.14); --glow-3: rgba(255,176,32,.12);
+  --shadow: 0 30px 80px rgba(40,20,80,.14); --btn-shadow: 0 10px 30px rgba(232,31,140,.30);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d0a17; --bg-2: #141022; --ink: #f4f1fb; --muted: #a39db3;
+    --line: rgba(244,241,251,.10); --line-2: rgba(244,241,251,.20); --card: rgba(26,21,42,.72);
+    --accent-violet: #b36bff; --accent-pink: #ff6fc2; --accent-orange: #ffb020;
+    --glow-1: rgba(154,53,255,.32); --glow-2: rgba(255,79,180,.18); --glow-3: rgba(255,176,32,.10);
+    --shadow: 0 40px 100px rgba(0,0,0,.55); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d0a17; --bg-2: #141022; --ink: #f4f1fb; --muted: #a39db3;
+  --line: rgba(244,241,251,.10); --line-2: rgba(244,241,251,.20); --card: rgba(26,21,42,.72);
+  --accent-violet: #b36bff; --accent-pink: #ff6fc2; --accent-orange: #ffb020;
+  --glow-1: rgba(154,53,255,.32); --glow-2: rgba(255,79,180,.18); --glow-3: rgba(255,176,32,.10);
+  --shadow: 0 40px 100px rgba(0,0,0,.55); color-scheme: dark;
+}
